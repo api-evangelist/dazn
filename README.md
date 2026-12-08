@@ -80,20 +80,20 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Dazn Domain Security](https://apis.io/security/dazn/dazn-domain-security/)
-- [Dazn Vulnerability Disclosure](https://apis.io/security/dazn/dazn-vulnerability-disclosure/)
+- [DAZN Domain Security](https://apis.io/security/dazn/dazn-domain-security/)
+- [DAZN Vulnerability Disclosure](https://apis.io/security/dazn/dazn-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Dazn Plans Pricing](https://apis.io/plans/dazn/dazn-plans-pricing/)
+- [DAZN Plans Pricing](https://apis.io/plans/dazn/dazn-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Dazn Rate Limits](https://apis.io/rate-limits/dazn/dazn-rate-limits/)
+- [DAZN Rate Limits](https://apis.io/rate-limits/dazn/dazn-rate-limits/)
 
 ## Where to find this API
 
@@ -110,14 +110,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 9.1** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 9.3** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 48.2 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 2.4 |
 | Access clarity | 0.0 |
 
@@ -144,6 +144,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
 
